@@ -187,6 +187,12 @@ footer a:hover{color:var(--text)}
   *{animation:none!important;transition:none!important}
   .anim .reveal:not(.in){opacity:1;transform:none}
 }
+
+/* фото компании */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gp{display:block;border-radius:var(--r-card);overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:4/3}
+.gp img{width:100%;height:100%;object-fit:cover;display:block}
+@media (min-width:861px){.gal{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}}
 </style>
 </head>
 <body>
@@ -209,7 +215,7 @@ footer a:hover{color:var(--text)}
   <img class="hero-img" src="hero.jpg" alt="Restart Wheels — шиномонтаж в Лермонтове" fetchpriority="high">
   <div class="hero-scrim"></div>
   <div class="wrap">
-    <span class="live"><i></i>Принимаем звонки · Пн–Сб 09:00–19:00</span>
+    <span class="live"><i></i>Запись по телефону · Пн–Сб 09:00–19:00</span>
     <h1>Шиномонтаж в Лермонтове</h1>
     <p class="lead">Restart Wheels — шиномонтаж в Лермонтове. Шиномонтаж. Позвоните — назовём стоимость и запишем на удобное время.</p>
     <div class="hero-actions">
@@ -228,7 +234,7 @@ footer a:hover{color:var(--text)}
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">Что делаем</p>
-      <h2>Ремонтируем и обслуживаем автомобили</h2>
+      <h2>Шиномонтаж и сезонное обслуживание</h2>
     </div>
     <div class="list">
       <div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M4 17l1-5 3-4h8l3 4 1 5"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/></svg><div><h3>Шиномонтаж</h3><p>Замена и балансировка колёс, ремонт проколов.</p></div></div><div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg><div><h3>Балансировка колёс</h3><p>Балансировка колёс на стенде.</p></div></div><div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h3l2-3h6v3h3l2 2v6h-3l-2 2H8l-2-2H4v-6h1Z"/><path d="M12 6V4"/></svg><div><h3>Ремонт проколов</h3><p>Ремонт проколов и порезов шин.</p></div></div><div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 6.6 6 10a6 6 0 0 1-12 0c0-3.4 3-6 6-10Z"/></svg><div><h3>Сезонная замена шин</h3><p>Сезонная замена и хранение шин.</p></div></div>
@@ -261,7 +267,7 @@ footer a:hover{color:var(--text)}
       </div>
       <div class="side">
         <a class="btn btn-primary" href="#contacts">Узнать цену</a>
-        <small>Без доплат на месте</small>
+        <small>Стоимость подтвердим по телефону</small>
       </div>
     </div>
   </div>
@@ -286,11 +292,23 @@ footer a:hover{color:var(--text)}
   </div>
 </section>
 
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Фото</p>
+      <h2>Фото сервиса</h2>
+      <p>Фотографии компании из 2ГИС.</p>
+    </div>
+    <div class="gal"><a class="gp" href="photo-1.jpg" target="_blank" rel="noopener"><img src="photo-1.jpg" alt="Restart Wheels — фото 1" loading="lazy"></a><a class="gp" href="photo-2.jpg" target="_blank" rel="noopener"><img src="photo-2.jpg" alt="Restart Wheels — фото 2" loading="lazy"></a><a class="gp" href="photo-3.jpg" target="_blank" rel="noopener"><img src="photo-3.jpg" alt="Restart Wheels — фото 3" loading="lazy"></a><a class="gp" href="photo-4.jpg" target="_blank" rel="noopener"><img src="photo-4.jpg" alt="Restart Wheels — фото 4" loading="lazy"></a></div>
+  </div>
+</section>
+
 <section class="sec" id="contacts">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">Контакты</p>
-      <h2>Связаться с диспетчером</h2>
+      <h2>Связаться с нами</h2>
     </div>
     <div class="contacts">
       <div class="card">

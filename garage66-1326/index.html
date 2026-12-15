@@ -185,6 +185,12 @@ footer a:hover{color:var(--text)}
   *{animation:none!important;transition:none!important}
   .anim .reveal:not(.in){opacity:1;transform:none}
 }
+
+/* фото компании */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gp{display:block;border-radius:var(--r-card);overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:4/3}
+.gp img{width:100%;height:100%;object-fit:cover;display:block}
+@media (min-width:861px){.gal{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}}
 </style>
 </head>
 <body>
@@ -296,6 +302,18 @@ footer a:hover{color:var(--text)}
       </div>
       <a class="btn btn-secondary" href="https://2gis.ru/stavropol/firm/70000001035841326/tab/reviews" target="_blank" rel="noopener">Отзывы в 2ГИС</a>
     </div>
+  </div>
+</section>
+
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Фото</p>
+      <h2>Наши работы</h2>
+      <p>Фотографии компании из 2ГИС.</p>
+    </div>
+    <div class="gal"><a class="gp" href="photo-1.jpg" target="_blank" rel="noopener"><img src="photo-1.jpg" alt="Garage66 — фото 1" loading="lazy"></a><a class="gp" href="photo-2.jpg" target="_blank" rel="noopener"><img src="photo-2.jpg" alt="Garage66 — фото 2" loading="lazy"></a><a class="gp" href="photo-3.jpg" target="_blank" rel="noopener"><img src="photo-3.jpg" alt="Garage66 — фото 3" loading="lazy"></a><a class="gp" href="photo-4.jpg" target="_blank" rel="noopener"><img src="photo-4.jpg" alt="Garage66 — фото 4" loading="lazy"></a></div>
   </div>
 </section>
 

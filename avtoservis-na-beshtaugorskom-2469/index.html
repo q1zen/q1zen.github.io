@@ -187,6 +187,12 @@ footer a:hover{color:var(--text)}
   *{animation:none!important;transition:none!important}
   .anim .reveal:not(.in){opacity:1;transform:none}
 }
+
+/* фото компании */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gp{display:block;border-radius:var(--r-card);overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:4/3}
+.gp img{width:100%;height:100%;object-fit:cover;display:block}
+@media (min-width:861px){.gal{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}}
 </style>
 </head>
 <body>
@@ -209,7 +215,7 @@ footer a:hover{color:var(--text)}
   <img class="hero-img" src="hero.jpg" alt="Автосервис на Бештаугорском шоссе — автосервис в Пятигорске" fetchpriority="high">
   <div class="hero-scrim"></div>
   <div class="wrap">
-    <span class="live"><i></i>Принимаем звонки · Пн–Пт 08:00–17:00</span>
+    <span class="live"><i></i>Запись по телефону · Пн–Пт 08:00–17:00</span>
     <h1>Автосервис в Пятигорске</h1>
     <p class="lead">Автосервис на Бештаугорском шоссе — автосервис в Пятигорске. Грузовой автосервис, Ремонт автобусов, Легковой автосервис. Позвоните — назовём стоимость и запишем на удобное время.</p>
     <div class="hero-actions">
@@ -255,13 +261,13 @@ footer a:hover{color:var(--text)}
     <div class="price-panel">
       <div>
         <p class="eyebrow">Стоимость</p>
-        <h2>Стоимость работ</h2>
-        <p>Зависит от модели и объёма работ. Опишите проблему по телефону — назовём точную сумму и запишем на удобное время.</p>
-        
+        <h2>Цены на работы</h2>
+        <p>Цены из карточки компании в 2ГИС. Точную стоимость назовём после осмотра автомобиля.</p>
+        <div class="prices"><div class="prow"><span>Услуги по ремонту и ТО ТС марки НЕФАЗ</span><b>1900 ₽ / час</b></div><div class="prow"><span>Услуги по ремонту и ТО ТС марки ПАЗ</span><b>1900 ₽ / час</b></div><div class="prow"><span>Услуги по ремонту и ТО ТС марки КАМАЗ</span><b>1900 ₽ / час</b></div><div class="prow"><span>Услуги по ремонту и ТО ТС марки МАЗ</span><b>1900 ₽ / час</b></div><div class="prow"><span>Услуги по ремонту и ТО ТС марки УАЗ</span><b>1600 ₽ / час</b></div><div class="prow"><span>Услуги по ремонту и ТО ТС марки ГАЗ</span><b>1600 ₽ / час</b></div><div class="prow"><span>Услуги по ремонту и ТО ТС марки ВАЗ</span><b>1400 ₽ / час</b></div><div class="prow"><span>Услуги по ремонту и ТО ТС марки Богдан</span><b>1900 ₽ / час</b></div></div>
       </div>
       <div class="side">
         <a class="btn btn-primary" href="#contacts">Узнать цену</a>
-        <small>Без доплат на месте</small>
+        <small>Стоимость подтвердим по телефону</small>
       </div>
     </div>
   </div>
@@ -269,11 +275,23 @@ footer a:hover{color:var(--text)}
 
 
 
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Фото</p>
+      <h2>Фото сервиса</h2>
+      <p>Фотографии компании из 2ГИС.</p>
+    </div>
+    <div class="gal"><a class="gp" href="photo-1.jpg" target="_blank" rel="noopener"><img src="photo-1.jpg" alt="Автосервис на Бештаугорском шоссе — фото 1" loading="lazy"></a><a class="gp" href="photo-2.jpg" target="_blank" rel="noopener"><img src="photo-2.jpg" alt="Автосервис на Бештаугорском шоссе — фото 2" loading="lazy"></a><a class="gp" href="photo-3.jpg" target="_blank" rel="noopener"><img src="photo-3.jpg" alt="Автосервис на Бештаугорском шоссе — фото 3" loading="lazy"></a></div>
+  </div>
+</section>
+
 <section class="sec" id="contacts">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">Контакты</p>
-      <h2>Связаться с диспетчером</h2>
+      <h2>Связаться с нами</h2>
     </div>
     <div class="contacts">
       <div class="card">
