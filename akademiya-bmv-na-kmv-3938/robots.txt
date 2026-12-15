@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://q1zen.github.io/akademiya-bmv-na-kmv-3938/sitemap.xml

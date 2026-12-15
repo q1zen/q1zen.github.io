@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://q1zen.github.io/avtoservis-na-shmidta-1947/sitemap.xml

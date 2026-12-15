@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://q1zen.github.io/sto-na-nikolskoy-4566/sitemap.xml

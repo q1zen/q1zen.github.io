@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://q1zen.github.io/avtoklinika-9396/sitemap.xml

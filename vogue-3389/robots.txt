@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://q1zen.github.io/vogue-3389/sitemap.xml

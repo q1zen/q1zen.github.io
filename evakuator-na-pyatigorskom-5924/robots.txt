@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://q1zen.github.io/evakuator-na-pyatigorskom-5924/sitemap.xml

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://q1zen.github.io/shinomontazh-na-sedlogorskoy-1940/sitemap.xml

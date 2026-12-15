@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://q1zen.github.io/shinomontazh-na-oranzhereynoy-9597/sitemap.xml

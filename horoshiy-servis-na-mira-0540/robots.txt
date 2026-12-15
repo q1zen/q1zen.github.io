@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://q1zen.github.io/horoshiy-servis-na-mira-0540/sitemap.xml
