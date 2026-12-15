@@ -138,7 +138,7 @@ $("app").innerHTML = `
    <div class="tot"><span>Итого</span><b id="total">0 ₽</b></div><div class="rng" id="rng"></div>
    <button class="btn" id="send">Отправить заявку <span class="ar">→</span></button><div id="smsg" role="status"></div></aside></div></section>
  <section id="gallery"><div class="eyebrow">Фото</div>
-  <div class="sh"><h2>Наши <em class="it">работы</em></h2><p>Фотографии компании.</p></div>
+  <div class="sh"><h2>Фото <em class="it">компании</em></h2><p>Фотографии из карточки 2ГИС.</p></div>
   <div class="gal" id="gal"></div></section>
  <section id="contact"><div class="eyebrow">Контакты</div>
   <div class="sh"><h2>Свяжитесь <em class="it">с нами</em></h2><p>Напишите в удобный мессенджер или позвоните.</p></div>
