@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://q1zen.github.io/pnevmopodveski-26-3360/sitemap.xml
