@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://q1zen.github.io/evakuator-mineralnye-vody-3389/sitemap.xml
