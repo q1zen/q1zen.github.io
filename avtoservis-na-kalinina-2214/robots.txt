@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://q1zen.github.io/avtoservis-na-kalinina-2214/sitemap.xml

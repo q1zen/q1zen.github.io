@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://q1zen.github.io/avtoservis-na-oktyabrskoy-1876/sitemap.xml

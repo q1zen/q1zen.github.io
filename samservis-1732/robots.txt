@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://q1zen.github.io/samservis-1732/sitemap.xml

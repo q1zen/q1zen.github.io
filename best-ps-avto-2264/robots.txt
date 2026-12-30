@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://q1zen.github.io/best-ps-avto-2264/sitemap.xml

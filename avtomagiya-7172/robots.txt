@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://q1zen.github.io/avtomagiya-7172/sitemap.xml

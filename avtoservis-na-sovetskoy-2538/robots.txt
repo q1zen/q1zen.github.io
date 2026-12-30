@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://q1zen.github.io/avtoservis-na-sovetskoy-2538/sitemap.xml

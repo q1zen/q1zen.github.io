@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://q1zen.github.io/evakuator-na-2-m-parallelnom-0660/sitemap.xml

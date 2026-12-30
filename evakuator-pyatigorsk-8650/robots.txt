@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://q1zen.github.io/evakuator-pyatigorsk-8650/sitemap.xml
